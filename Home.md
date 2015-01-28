@@ -1,1 +1,1 @@
-All instructions are wrong and useless.  Says to install EGGBOT software and install drivers, then install inkscape extensions.  UUUM< YEAH, OKAY, where are the drivers? which of two folders do I move to inkscape or is it supposed to happen automatically based on instructions per eggbot wiki.  Well, which is?  I download this REPO, it's unzipped on my desktop, now what? How do I get this ebb to install any of it? 
+...  Update instructions on how to install Eggbot
